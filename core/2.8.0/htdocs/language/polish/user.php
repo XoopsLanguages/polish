@@ -138,3 +138,21 @@ define('_US_DESCRIPTIONMAX', 'Maksymalna długość: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Czy na pewno chcesz się wylogować?');
+
+// ---- scaffolded for [polish] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Hasło zawiera znak, którego nie można użyć.');
+define('_US_PWDTOOLONG', 'Hasło przekracza maksymalną długość.');
+define('_US_FORGETDEVICES', 'Zapomnij zapamiętane urządzenia');
+define('_US_FORGETDEVICES_CONFIRM', 'Wyłączyć automatyczne logowanie na wszystkich urządzeniach, które zapamiętały to konto? Każde z nich zapyta o hasło przy następnym logowaniu. Sesje już otwarte na innych urządzeniach pozostaną aktywne do ich zakończenia; zmień hasło, aby je również zakończyć.');
+define('_US_FORGETDEVICES_DONE', 'Zapamiętane urządzenia zostały zapomniane. Każde z nich zapyta o hasło przy następnym logowaniu.');
+define('_US_FORGETDEVICES_FAILED', 'Nie udało się zapomnieć zapamiętanych urządzeń. Spróbuj ponownie później.');
+define('_US_REMEMBER_NOT_CLEARED', 'Nie udało się usunąć na serwerze zapamiętanego logowania na tym urządzeniu. Jego właściciel może je wyłączyć za pomocą opcji „Zapomnij zapamiętane urządzenia” w ustawieniach konta.');
+define('_US_LOGOUT_UNCONFIRMED', 'To urządzenie zostało wylogowane, ale witryna nie mogła potwierdzić, że zapamiętane logowanie zostało anulowane. Jeśli uważasz, że plik cookie mógł zostać skopiowany, użyj opcji „Zapomnij zapamiętane urządzenia” lub zmień hasło.');
+define('_US_REMEMBER_NOT_SAVED', 'Jesteś zalogowany, ale nie udało się zapamiętać tego urządzenia. Przy następnym logowaniu zostaniesz poproszony o hasło.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Administratorzy');
+define('_US_GROUP_USERS', 'Zarejestrowani użytkownicy');
+define('_US_GROUP_ANONYMOUS', 'Anonimowi użytkownicy');
+define('_US_LANGUAGE', 'Język');
+define('_US_LANGUAGE_DESC', 'Wybierz język używany na Twoim koncie.');

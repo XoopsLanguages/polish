@@ -37,3 +37,33 @@ define('THEME_INBOX_LINK', 'Kliknij tutaj, aby wyświetlić swoją Skrzynkę odb
 
 // Toolbar
 define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Edytuj ten blok');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Edycja bloków');
+define('THEME_TOOLBAR_SETTINGS', 'Ustawienia');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Konfiguracja systemu');
+define('THEME_TOOLBAR_PREFERENCES', 'Preferencje');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Moduł systemowy');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Ustawienia ogólne');
+define('THEME_TOOLBAR_MENUS', 'Menu');
+define('THEME_TOOLBAR_LANGUAGES', 'Języki');
+define('THEME_TOOLBAR_TOOLS', 'Narzędzia');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Opcje systemu');
+define('THEME_TOOLBAR_MODULES', 'Moduły');
+define('THEME_TOOLBAR_BLOCKS', 'Bloki');
+define('THEME_TOOLBAR_TEMPLATES', 'Szablony');
+define('THEME_TOOLBAR_MAINTENANCE', 'Konserwacja');
+define('THEME_TOOLBAR_DEBUGMODE', 'Tryb debugowania');
+define('THEME_TOOLBAR_THIS_MODULE', 'Ten moduł');
+define('THEME_TOOLBAR_USER_TOOLS', 'Użytkownik');
+define('THEME_TOOLBAR_USERS', 'Użytkownicy');
+define('THEME_TOOLBAR_GROUPS', 'Grupy');
+define('THEME_TOOLBAR_RANKS', 'Rangi');
+define('THEME_TOOLBAR_FIND', 'Szukaj');
+define('THEME_TOOLBAR_MAIL', 'Poczta');
+define('THEME_TOOLBAR_COMMENTS', 'Komentarze');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Obraz');
+define('THEME_TOOLBAR_IMAGES', 'Obrazy');
+define('THEME_TOOLBAR_AVATARS', 'Awatary');
+define('THEME_TOOLBAR_SMILIES', 'Emotikony');
+define('THEME_TOOLBAR_BANNERS', 'Banery');

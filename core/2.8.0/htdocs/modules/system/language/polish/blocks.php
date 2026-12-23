@@ -48,3 +48,13 @@ define('_MB_SYSTEM_REMEMBERME', 'Zapamiętaj mnie');
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Wysokość bloku (linie)');
 //2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Blok 'Oczekujące treści' jest przestarzały od wersji XOOPS 2.5.11, proszę użyć modułu Waiting");
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Język');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Sposób wyświetlania języków');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Siatka flag');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Flagi i nazwy własne');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Tylko nazwy własne');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Lista rozwijana');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Kolumny (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Szerokość flagi w pikselach (16–48)');

@@ -73,3 +73,7 @@ define('_AM_SYSTEM_MAINTENANCE_TIPS', '
 <ul>
 <li>Możesz przeprowadzić prostą konserwację swojej instalacji XOOPS: wyczyść pamięć podręczną, tabelę sesji oraz wykonaj konserwację tabel bazy danych.</li>
 </ul>');
+
+// ---- scaffolded for [polish] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Nie udało się utworzyć ani zabezpieczyć katalogu zrzutów, więc zrzut nie został zapisany.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Zrzut został zapisany, ale nie udało się ograniczyć jego uprawnień do właściciela (0600). Sprawdź plik, zanim zostawisz go na serwerze.');

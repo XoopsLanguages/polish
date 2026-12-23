@@ -37,3 +37,6 @@ define('_CONTINUE', 'Kontynuuj');
 define('XOOPS_ERROR_ENCOUNTERED', 'Błąd');
 define('XOOPS_ERROR_SEE_BELOW', 'Poniżej znajdują się komunikaty.');
 define('_FILE_ACCESS_ERROR', 'Nie można uzyskać dostępu do pliku %s');
+
+// ---- scaffolded for [polish] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Przełącz nawigację');

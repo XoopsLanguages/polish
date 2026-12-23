@@ -13,6 +13,7 @@ define(
 <em>Aktualizacja</em> sprawdzi tę instalację XOOPS i zastosuje wszelkie potrzebne poprawki, aby była kompatybilna 
 z nowym kodem XOOPS. Poprawki mogą obejmować zmiany w bazie danych, dodanie ustawień domyślnych dla nowych
 elementy konfiguracji, aktualizacje plików i danych i nie tylko.
+Kreator sprawdza każdy krok względem bieżącego stanu Twojej witryny, więc krok z wcześniejszej wersji może nadal wymagać pracy.
 <p>
 Po każdej łatce osoba aktualizująca zgłosi status i będzie czekać na kontynuację wprowadzonych danych. Na
 zakończeniu aktualizacji kontrola zostanie przekazana funkcji aktualizacji modułu systemu.
@@ -26,3 +27,7 @@ Po zakończeniu aktualizacji nie zapomnij:
 
 EOT,
 );
+
+// ---- scaffolded for [polish] from english/upgrade/language/english/welcome.php ----
+define('_XOOPS_UPGRADE_BACKUP_CONFIRM', 'Mam aktualną kopię zapasową bazy danych, pliku mainfile.php i folderu xoops_data oraz wiem, jak ją przywrócić.');
+define('_XOOPS_UPGRADE_BACKUP_REQUIRED', 'Poprawki zmieniają bazę danych i pliki w miejscu i nie można ich stąd cofnąć. Najpierw wykonaj kopię zapasową, a następnie zaznacz poniższe pole, aby kontynuować.');

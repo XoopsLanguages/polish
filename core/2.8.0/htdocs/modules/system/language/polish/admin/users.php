@@ -155,3 +155,6 @@ define('_AM_SYSTEM_USERS_ADVANCED_SEARCH', 'Wyszukiwanie zaawansowane');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Nie ma takiego użytkownika');
+
+// ---- scaffolded for [polish] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'Adres e-mail jest nieprawidłowy');

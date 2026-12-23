@@ -57,3 +57,8 @@ define('_BANNERS_NO_ID', 'Nie wykryto prawidłowego ID');
 
 //2.7.0
 define('_BANNERS_NO_FLASH', '>Przepraszamy, pliki Flash (.swf) nie są już obsługiwane. Proszę użyć nowoczesnego formatu wideo.');
+
+// ---- scaffolded for [polish] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Wylogować się z panelu klienta banerów?');
+define('_BANNERS_LOGGED_OUT', 'Wylogowano z panelu klienta banerów.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Wysłać statystyki baneru %d na adres e-mail Twojego konta?');

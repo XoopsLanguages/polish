@@ -11,7 +11,7 @@ define('_AM_TH_Przeglądarka', 'AGENT');
 define('_AM_TH_TYPE', 'Typ');
 define('_AM_TH_DESCRIPTION', 'Opis');
 define('_AM_TH_BADIPS', 'Złe adresy IP<br><br><span style="font-weight:normal;">Wpisz każdy adres IP w nowej linii<br>puste oznacza, że wszystkie adresy IP są dozwolone</span>');
-define('_AM_TH_GROUP1IPS', 'Dozwolone adresy IP dla Grupy=1<br><br><span style="font-weight:normal;">Wpisz każdy adres IP w nowej linii.<br>192.168. oznacza 192.168.*<br>puste oznacza, że wszystkie adresy IP są dozwolone</span>');
+define('_AM_TH_GROUP1IPS', 'Dozwolone adresy IP dla Grupy=1<br><br><span style="font-weight:normal;">Wpisz jeden adres lub prefiks w każdym wierszu. Prefiksy kończą się kropką lub dwukropkiem (192.168. lub 2001:db8:).<br>Uwzględnij swój bieżący adres IP albo pozostaw pole puste, aby zezwolić wszystkim adresom IP.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Skompresuj log');
 define('_AM_BUTTON_COMPACTLOG', 'Skompresuj!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Zduplikowane rekordy (IP,Typ) zostaną usunięte');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Ostatnia godzina');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [polish] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Żadna z list nie została zapisana. Wpisz prawidłowe adresy lub prefiksy Grupy 1 zawierające Twój bieżący adres IP albo pozostaw pole puste, aby zezwolić wszystkim adresom IP.');

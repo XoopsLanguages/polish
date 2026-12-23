@@ -88,8 +88,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Wiadomość prywatna');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Włącz system menu');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Włącz wbudowany system zarządzania menu do nawigacji po witrynie');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Włącz administrację językami');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Zarządzaj rejestrem języków, pakietami, kontrolą stanu i nadpisaniami tłumaczeń.');
 define('_MI_SYSTEM_BNAME14', 'Przełącznik języka');
-

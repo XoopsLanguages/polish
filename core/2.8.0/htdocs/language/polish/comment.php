@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Wyłącz komentarze');
 define('_CM_USER', 'Nazwa');
 define('_CM_EMAIL', 'E-mail');
 define('_CM_URL', 'Strona internetowa');
+
+// ---- scaffolded for [polish] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Nie udało się zapisać komentarza.');

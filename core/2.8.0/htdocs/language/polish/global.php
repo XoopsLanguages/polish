@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [polish] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Pokaż hasło');
+define('_HIDE_PASSWORD', 'Ukryj hasło');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Konto nie zostało zapisane: nie udało się odczytać jego bieżącego poziomu. Spróbuj ponownie.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Konto nie zostało aktywowane: nie udało się usunąć zapamiętanych urządzeń. Spróbuj ponownie.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Konto nie zostało zapisane: jego poziom został w międzyczasie zmieniony przez kogoś innego. Wczytaj konto ponownie i spróbuj jeszcze raz.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Nie udało się zapisać konta.');

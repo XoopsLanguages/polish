@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Flaga (opcjonalnie)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Flaga automatyczna (w zależności od języka)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Flaga jest przydzielana automatycznie. Wybierz lokalny plik PNG z obrazów/flag, aby go zastąpić, lub wyczyść nazwę pliku, aby przywrócić wybór automatyczny.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Flaga jest przydzielana automatycznie. Wybierz inną z images/flags lub flagę automatyczną, aby do niej wrócić.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Pobierz wyniki');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Pobrane i zainstalowane');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP wysłany do przeglądarki (nie zainstalowany)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Zaktualizowano pliki źródłowe %d
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Podgląd kodu');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filtruj według nazwy lub kodu języka');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Wybrane (łącznie z ukrytymi wierszami):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Pokazuj nowym odwiedzającym język ich przeglądarki, jeśli jest tu włączony');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'W przeciwnym razie nowi odwiedzający widzą język domyślny. Blok języka i język w profilu użytkownika mają zawsze pierwszeństwo.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Wyczyść pamięć podręczną tłumaczeń');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Odśwież tłumaczenia po ręcznych edycjach. Czyści również całą renderowaną pamięć podręczną wyników Smarty.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Wyczyszczono pamięć podręczną wyników tłumaczenia i renderowania Smarty.');
